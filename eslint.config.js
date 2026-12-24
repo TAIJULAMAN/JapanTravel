@@ -6,7 +6,6 @@ import reactRefresh from 'eslint-plugin-react-refresh'
 import { createRequire } from 'module';
 
 const require = createRequire(import.meta.url);
-
 export default [
   { ignores: ['dist'] },
   {
